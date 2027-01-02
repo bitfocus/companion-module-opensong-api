@@ -1,0 +1,32 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "opensong-api",
+	"name": "opensong-api",
+	"shortname": "OpenSong",
+	"description": "Controls presentations in OpenSong",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-opensong-api.git",
+	"bugs": "https://github.com/bitfocus/companion-module-opensong-api/issues",
+	"maintainers": [
+		{
+			"name": "Noah Callaway",
+			"email": "noah@thecallaways.net"
+		},
+		{
+			"name": "Yuri Vidal",
+			"email": "yu.ri.vidal@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "OpenSong",
+	"products": ["OpenSong"],
+	"keywords": ["Lyrics", "Worship", "Presentation"]
+}

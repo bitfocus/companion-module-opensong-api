@@ -1,29 +1,34 @@
 {
 	"name": "opensong-api",
-	"version": "1.0.2",
-	"api_version": "1.0.0",
-	"keywords": [
-		"Software"
-	],
-	"manufacturer": "OpenSong",
-	"product": "API",
-	"shortname": "OpenSong",
-	"description": "OpenSong plugin for companion",
-	"main": "index.js",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
+	},
+	"author": "Noah Callaway <noah@thecallaways.net>",
+	"license": "MIT",
+	"homepage": "https://github.com/bitfocus/companion-module-opensong-api#readme",
+	"bugs": {
+		"url": "https://github.com/bitfocus/companion-module-opensong-api/issues"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-opensong-api.git"
 	},
-	"author": "Noah Callaway <noah@thecallaways.net>",
-	"contributors": [
-		"Yuri Vidal <yu.ri.vidal@gmail.com>"
-	],
-	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/bitfocus/companion-module-opensong-api/issues"
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
 	},
-	"homepage": "https://github.com/bitfocus/companion-module-opensong-api#readme"
+	"dependencies": {
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
